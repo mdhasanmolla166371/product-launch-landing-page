@@ -221,6 +221,7 @@ font-size: clamp(40px, 4.5vw, 60px);
   flex-direction: column;
   padding: 40px 20px 40px 0;
   gap: 24px;
+  border-top: 1px solid rgba(0, 0, 0, 0.103);
 }
 
 .cardContent {
@@ -508,7 +509,10 @@ font-size: clamp(40px, 4.5vw, 60px);
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   flex-direction: row;
   gap: 20px;
-  padding-bottom: 120px;
+  padding-bottom: 120px; 
+   
+  align-items: center;
+
 }
 .testimonialPhoto {
   flex: 1;
@@ -528,6 +532,8 @@ font-size: clamp(40px, 4.5vw, 60px);
   flex-direction: column;
   gap: 50px;
   padding-left: 50px;
+  border-top: 1px solid rgba(0, 0, 0, 0.103);
+
 }
 .quote p {
   font-size: 40px;
@@ -562,6 +568,8 @@ font-size: clamp(40px, 4.5vw, 60px);
   gap: 80px;
   padding-bottom: 120px;
   padding-top: 80px;
+    border-top: 1px solid rgba(0, 0, 0, 0.103);
+
 }
 .frame {
   display: flex;
@@ -606,6 +614,8 @@ font-size: clamp(40px, 4.5vw, 60px);
   flex-direction: column;
   gap: 60px;
   padding: 60px 30px 20px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.103);
+
 }
 .lockup p {
   font-size: 80px;
@@ -696,6 +706,8 @@ font-size: clamp(40px, 4.5vw, 60px);
   flex-direction: column;
   gap: 80px;
   padding: 40px 0 20px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.103);
+
 }
 
 .footerNav {
