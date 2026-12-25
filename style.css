@@ -532,7 +532,7 @@ header h1 {
   border-top: 1px solid rgba(0, 0, 0, 0.103);
 }
 .quote p {
-  font-size: clamp(32px 3.12vw 40px);
+  font-size:  40px;
   font-family: Crimson text;
   line-height: 105%;
   letter-spacing: -4%;
@@ -856,6 +856,10 @@ header h1 {
     padding: 40px 16px 0 16px;
     text-align: justify;
   }
+  .quote p {
+  font-size:  32px;
+  
+}
   .name {
     flex-direction: row;
     align-items: center;
