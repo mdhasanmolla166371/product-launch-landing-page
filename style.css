@@ -12,7 +12,7 @@
 .text-reveal {
   animation: fadeUp linear both;
   animation-timeline: view();
-  animation-range: entry 10% cover 40%;
+  animation-range: entry 10% cover 30%;
 }
 
 * {
@@ -43,7 +43,7 @@ body {
 
 .navigations {
  
-  width: 100%;
+  max-width: 1280px;
   position: relative;
   z-index: 111;
   display: flex;
@@ -51,6 +51,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 20px 40px 80px 40px;
+  margin: 0 auto;
 }
 
 .navlogo {
